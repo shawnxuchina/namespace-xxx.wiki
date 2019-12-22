@@ -4,6 +4,15 @@
 
 The following operators have been overloaded to work with BigNumbers:
 
+## `=`
+
+Assignment operator
+
+`Bignumber a = "1",b;`
+`b = a;`
+
+b:1
+
 ## `+`
 
 Addition operator

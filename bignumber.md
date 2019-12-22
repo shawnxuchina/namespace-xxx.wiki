@@ -29,7 +29,7 @@ Output stream operator
 `Bignumber a = "1"`
 `cout << a`
 
-output:1
+Output:1
 
 ## `<<`
 
